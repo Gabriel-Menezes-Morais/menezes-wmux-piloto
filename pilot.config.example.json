@@ -1,0 +1,10 @@
+{
+  "transport": "dry-run",
+  "loopbackUrl": "http://127.0.0.1:47811/events",
+  "maxAttempts": 5,
+  "backoffBaseMs": 1000,
+  "dedupWindowMs": 2000,
+  "mcpEvents": {
+    "project": "wmux"
+  }
+}

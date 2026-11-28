@@ -1,0 +1,12 @@
+data/
+node_modules/
+vendor/
+activation/*
+!activation/claude-settings.json
+!activation/codex-hooks.json
+prova/
+stdout
+*.log
+.env
+.env.*
+pilot.config.json

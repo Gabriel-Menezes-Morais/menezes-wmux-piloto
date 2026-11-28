@@ -1,0 +1,8 @@
+{
+  "name": "menezes-wmux-piloto",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/pilot.test.mjs test/codex.test.mjs test/mcp-events.test.mjs test/remote-console-bridge.test.mjs test/codex-wmux-state.test.mjs"
+  }
+}
